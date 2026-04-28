@@ -1,0 +1,3397 @@
+[
+  {
+    "name": "Chicco Easy Meal High Chair",
+    "brand": "Chicco",
+    "price_aed": 331.0,
+    "category": "Feeding",
+    "age_range": "6m-3y",
+    "tags": [
+      "high chair",
+      "starting solids",
+      "feeding",
+      "weaning"
+    ],
+    "id": "MW-00001",
+    "in_stock": true,
+    "rating": 3.5,
+    "review_count": 293
+  },
+  {
+    "name": "Munchkin Stay Put Suction Bowl Set (3pk)",
+    "brand": "Munchkin",
+    "price_aed": 96.0,
+    "category": "Feeding",
+    "age_range": "4m+",
+    "tags": [
+      "suction bowl",
+      "weaning",
+      "starting solids",
+      "BPA-free"
+    ],
+    "id": "MW-00002",
+    "in_stock": true,
+    "rating": 3.7,
+    "review_count": 770
+  },
+  {
+    "name": "BÉABA Babycook Neo Baby Food Maker",
+    "brand": "BÉABA",
+    "price_aed": 596.0,
+    "category": "Feeding",
+    "age_range": "4m+",
+    "tags": [
+      "baby food processor",
+      "steam cooker",
+      "starting solids",
+      "blender"
+    ],
+    "id": "MW-00003",
+    "in_stock": false,
+    "rating": 4.1,
+    "review_count": 42
+  },
+  {
+    "name": "NUK Silicone First Spoons (2pk)",
+    "brand": "NUK",
+    "price_aed": 42.0,
+    "category": "Feeding",
+    "age_range": "4m+",
+    "tags": [
+      "silicone spoon",
+      "weaning spoon",
+      "starting solids"
+    ],
+    "id": "MW-00004",
+    "in_stock": true,
+    "rating": 4.4,
+    "review_count": 586
+  },
+  {
+    "name": "Philips Avent Anti-Colic Bottle (260ml)",
+    "brand": "Philips Avent",
+    "price_aed": 68.0,
+    "category": "Feeding",
+    "age_range": "0m+",
+    "tags": [
+      "bottle",
+      "anti-colic",
+      "newborn",
+      "feeding"
+    ],
+    "id": "MW-00005",
+    "in_stock": true,
+    "rating": 4.3,
+    "review_count": 237
+  },
+  {
+    "name": "Tommee Tippee Sippy Cup (230ml)",
+    "brand": "Tommee Tippee",
+    "price_aed": 58.0,
+    "category": "Feeding",
+    "age_range": "6m+",
+    "tags": [
+      "sippy cup",
+      "straw cup",
+      "starting solids",
+      "weaning"
+    ],
+    "id": "MW-00006",
+    "in_stock": true,
+    "rating": 4.8,
+    "review_count": 789
+  },
+  {
+    "name": "Munchkin Miracle 360 Trainer Cup",
+    "brand": "Munchkin",
+    "price_aed": 75.0,
+    "category": "Feeding",
+    "age_range": "6m+",
+    "tags": [
+      "sippy cup",
+      "trainer cup",
+      "weaning"
+    ],
+    "id": "MW-00007",
+    "in_stock": true,
+    "rating": 4.0,
+    "review_count": 171
+  },
+  {
+    "name": "My Brest Friend Original Nursing Pillow",
+    "brand": "My Brest Friend",
+    "price_aed": 256.0,
+    "category": "Nursing",
+    "age_range": "newborn",
+    "tags": [
+      "nursing pillow",
+      "breastfeeding",
+      "newborn"
+    ],
+    "id": "MW-00008",
+    "in_stock": true,
+    "rating": 3.7,
+    "review_count": 401
+  },
+  {
+    "name": "Medela Pump In Style MaxFlow Breast Pump",
+    "brand": "Medela",
+    "price_aed": 1180.0,
+    "category": "Nursing",
+    "age_range": "newborn+",
+    "tags": [
+      "breast pump",
+      "electric pump",
+      "pumping",
+      "return to work"
+    ],
+    "id": "MW-00009",
+    "in_stock": true,
+    "rating": 4.4,
+    "review_count": 838
+  },
+  {
+    "name": "Haakaa Silicone Manual Breast Pump (150ml)",
+    "brand": "Haakaa",
+    "price_aed": 82.0,
+    "category": "Nursing",
+    "age_range": "newborn+",
+    "tags": [
+      "breast pump",
+      "manual pump",
+      "nursing"
+    ],
+    "id": "MW-00010",
+    "in_stock": true,
+    "rating": 3.7,
+    "review_count": 399
+  },
+  {
+    "name": "Lansinoh Milk Storage Bags (25pk)",
+    "brand": "Lansinoh",
+    "price_aed": 60.0,
+    "category": "Nursing",
+    "age_range": "newborn+",
+    "tags": [
+      "milk storage bags",
+      "pumping",
+      "breastmilk",
+      "return to work"
+    ],
+    "id": "MW-00011",
+    "in_stock": true,
+    "rating": 4.4,
+    "review_count": 382
+  },
+  {
+    "name": "Medela Nursing Bra — Seamless Comfort",
+    "brand": "Medela",
+    "price_aed": 157.0,
+    "category": "Nursing",
+    "age_range": "nursing",
+    "tags": [
+      "nursing bra",
+      "breastfeeding",
+      "maternity"
+    ],
+    "id": "MW-00012",
+    "in_stock": true,
+    "rating": 3.6,
+    "review_count": 245
+  },
+  {
+    "name": "Graco Pack 'n Play Newborn Bassinet",
+    "brand": "Graco",
+    "price_aed": 536.0,
+    "category": "Sleep",
+    "age_range": "0-3m",
+    "tags": [
+      "bassinet",
+      "newborn sleep",
+      "co-sleeper",
+      "pack n play"
+    ],
+    "id": "MW-00013",
+    "in_stock": true,
+    "rating": 4.8,
+    "review_count": 115
+  },
+  {
+    "name": "Aden + Anais Muslin Swaddle Blankets (4pk)",
+    "brand": "Aden + Anais",
+    "price_aed": 194.0,
+    "category": "Sleep",
+    "age_range": "0-3m",
+    "tags": [
+      "swaddle",
+      "muslin",
+      "newborn",
+      "sleep sack",
+      "swaddle blanket"
+    ],
+    "id": "MW-00014",
+    "in_stock": true,
+    "rating": 4.8,
+    "review_count": 178
+  },
+  {
+    "name": "HALO SleepSack Wearable Blanket (S)",
+    "brand": "HALO",
+    "price_aed": 133.0,
+    "category": "Sleep",
+    "age_range": "0-6m",
+    "tags": [
+      "sleep sack",
+      "wearable blanket",
+      "swaddle",
+      "newborn"
+    ],
+    "id": "MW-00015",
+    "in_stock": true,
+    "rating": 3.9,
+    "review_count": 711
+  },
+  {
+    "name": "Chicco Next2Me Magic Co-Sleeping Crib",
+    "brand": "Chicco",
+    "price_aed": 948.0,
+    "category": "Sleep",
+    "age_range": "0-6m",
+    "tags": [
+      "crib",
+      "co-sleeper",
+      "bassinet",
+      "newborn sleep"
+    ],
+    "id": "MW-00016",
+    "in_stock": true,
+    "rating": 3.8,
+    "review_count": 758
+  },
+  {
+    "name": "Dreambaby Retractable Gate (76-82cm)",
+    "brand": "Dreambaby",
+    "price_aed": 258.0,
+    "category": "Safety",
+    "age_range": "6m-2y",
+    "tags": [
+      "baby gate",
+      "stair gate",
+      "baby proofing",
+      "crawling"
+    ],
+    "id": "MW-00017",
+    "in_stock": true,
+    "rating": 3.9,
+    "review_count": 667
+  },
+  {
+    "name": "Safety 1st Outlet Plug Covers (36pk)",
+    "brand": "Safety 1st",
+    "price_aed": 41.0,
+    "category": "Safety",
+    "age_range": "6m+",
+    "tags": [
+      "outlet covers",
+      "baby proofing",
+      "electrical safety",
+      "crawling"
+    ],
+    "id": "MW-00018",
+    "in_stock": true,
+    "rating": 4.0,
+    "review_count": 798
+  },
+  {
+    "name": "Dreambaby Foam Corner Guards (4pk)",
+    "brand": "Dreambaby",
+    "price_aed": 48.0,
+    "category": "Safety",
+    "age_range": "6m+",
+    "tags": [
+      "corner guards",
+      "edge guards",
+      "baby proofing",
+      "crawling"
+    ],
+    "id": "MW-00019",
+    "in_stock": true,
+    "rating": 3.5,
+    "review_count": 335
+  },
+  {
+    "name": "Infantino Grow-With-Me 4-in-1 Walker",
+    "brand": "Infantino",
+    "price_aed": 343.0,
+    "category": "Safety",
+    "age_range": "9m-2y",
+    "tags": [
+      "push walker",
+      "walking toy",
+      "baby walker",
+      "pull to stand"
+    ],
+    "id": "MW-00020",
+    "in_stock": false,
+    "rating": 4.9,
+    "review_count": 592
+  },
+  {
+    "name": "Mustela Gentle Cleansing Gel (500ml)",
+    "brand": "Mustela",
+    "price_aed": 96.0,
+    "category": "Skincare",
+    "age_range": "0m+",
+    "tags": [
+      "baby wash",
+      "baby skincare",
+      "gentle cleanser",
+      "newborn"
+    ],
+    "id": "MW-00021",
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 417
+  },
+  {
+    "name": "Cetaphil Baby Moisturising Lotion (400ml)",
+    "brand": "Cetaphil",
+    "price_aed": 75.0,
+    "category": "Skincare",
+    "age_range": "0m+",
+    "tags": [
+      "baby lotion",
+      "moisturiser",
+      "baby skincare",
+      "newborn"
+    ],
+    "id": "MW-00022",
+    "in_stock": true,
+    "rating": 3.7,
+    "review_count": 154
+  },
+  {
+    "name": "Angelcare Soft Touch Baby Bath Support",
+    "brand": "Angelcare",
+    "price_aed": 147.0,
+    "category": "Bath",
+    "age_range": "0-6m",
+    "tags": [
+      "bath support",
+      "baby bath",
+      "newborn",
+      "bath seat"
+    ],
+    "id": "MW-00023",
+    "in_stock": true,
+    "rating": 3.9,
+    "review_count": 610
+  },
+  {
+    "name": "Skip Hop Moby Smart Sling 3-Stage Tub",
+    "brand": "Skip Hop",
+    "price_aed": 199.0,
+    "category": "Bath",
+    "age_range": "0-2y",
+    "tags": [
+      "baby bath tub",
+      "bath tub",
+      "bath seat",
+      "bath toys"
+    ],
+    "id": "MW-00024",
+    "in_stock": true,
+    "rating": 4.0,
+    "review_count": 153
+  },
+  {
+    "name": "Skip Hop Vibrant Village Activity Gym",
+    "brand": "Skip Hop",
+    "price_aed": 353.0,
+    "category": "Play",
+    "age_range": "0-12m",
+    "tags": [
+      "play mat",
+      "activity gym",
+      "tummy time",
+      "sensory",
+      "newborn play"
+    ],
+    "id": "MW-00025",
+    "in_stock": false,
+    "rating": 3.6,
+    "review_count": 124
+  },
+  {
+    "name": "Nuby Garden Fresh Fruitsicles Teether (4pk)",
+    "brand": "Nuby",
+    "price_aed": 54.0,
+    "category": "Teething",
+    "age_range": "4m+",
+    "tags": [
+      "teether",
+      "teething toy",
+      "sensory",
+      "BPA-free"
+    ],
+    "id": "MW-00026",
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 622
+  },
+  {
+    "name": "Fisher-Price Laugh & Learn Smart Stages Chair",
+    "brand": "Fisher-Price",
+    "price_aed": 189.0,
+    "category": "Play",
+    "age_range": "9m-3y",
+    "tags": [
+      "learning toy",
+      "musical toy",
+      "toddler toy",
+      "educational"
+    ],
+    "id": "MW-00027",
+    "in_stock": true,
+    "rating": 5.0,
+    "review_count": 553
+  },
+  {
+    "name": "Manhattan Toy Winkel Rattle & Sensory Toy",
+    "brand": "Manhattan Toy",
+    "price_aed": 93.0,
+    "category": "Play",
+    "age_range": "3m-2y",
+    "tags": [
+      "rattle",
+      "sensory toy",
+      "teether",
+      "soft toy"
+    ],
+    "id": "MW-00028",
+    "in_stock": true,
+    "rating": 4.9,
+    "review_count": 708
+  },
+  {
+    "name": "VTech Baby Sort & Discover Activity Cube",
+    "brand": "VTech",
+    "price_aed": 157.0,
+    "category": "Play",
+    "age_range": "6m-3y",
+    "tags": [
+      "shape sorter",
+      "stacking toys",
+      "educational",
+      "activity cube"
+    ],
+    "id": "MW-00029",
+    "in_stock": true,
+    "rating": 4.3,
+    "review_count": 285
+  },
+  {
+    "name": "Melissa & Doug Wooden Stacking Rainbow",
+    "brand": "Melissa & Doug",
+    "price_aed": 128.0,
+    "category": "Play",
+    "age_range": "12m+",
+    "tags": [
+      "stacking toys",
+      "wooden toy",
+      "educational",
+      "toddler"
+    ],
+    "id": "MW-00030",
+    "in_stock": true,
+    "rating": 3.9,
+    "review_count": 173
+  },
+  {
+    "name": "Pampers Newborn Nappies Size 1 (84pk)",
+    "brand": "Pampers",
+    "price_aed": 97.0,
+    "category": "Diapering",
+    "age_range": "0-3m",
+    "tags": [
+      "newborn diapers",
+      "nappies",
+      "disposable diapers",
+      "newborn"
+    ],
+    "id": "MW-00031",
+    "in_stock": true,
+    "rating": 4.8,
+    "review_count": 281
+  },
+  {
+    "name": "Huggies Ultra Comfort Newborn Nappies (84pk)",
+    "brand": "Huggies",
+    "price_aed": 91.0,
+    "category": "Diapering",
+    "age_range": "0-3m",
+    "tags": [
+      "newborn diapers",
+      "nappies",
+      "newborn",
+      "diapering"
+    ],
+    "id": "MW-00032",
+    "in_stock": true,
+    "rating": 4.3,
+    "review_count": 120
+  },
+  {
+    "name": "Radio Flyer Classic Red Tricycle",
+    "brand": "Radio Flyer",
+    "price_aed": 375.0,
+    "category": "Outdoor Play",
+    "age_range": "12m-3y",
+    "tags": [
+      "ride-on toys",
+      "tricycle",
+      "outdoor",
+      "toddler"
+    ],
+    "id": "MW-00033",
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 635
+  },
+  {
+    "name": "Summer Infant My Fun Potty",
+    "brand": "Summer Infant",
+    "price_aed": 129.0,
+    "category": "Potty Training",
+    "age_range": "18m+",
+    "tags": [
+      "potty training seat",
+      "potty",
+      "toilet training",
+      "toddler"
+    ],
+    "id": "MW-00034",
+    "in_stock": true,
+    "rating": 3.7,
+    "review_count": 809
+  },
+  {
+    "name": "Ergobaby 360 All-Position Baby Carrier",
+    "brand": "Ergobaby",
+    "price_aed": 632.0,
+    "category": "Carriers",
+    "age_range": "0m-4y",
+    "tags": [
+      "baby carrier",
+      "ergonomic carrier",
+      "babywearing"
+    ],
+    "id": "MW-00035",
+    "in_stock": true,
+    "rating": 4.4,
+    "review_count": 512
+  },
+  {
+    "name": "Doona Infant Car Seat + Stroller",
+    "brand": "Doona",
+    "price_aed": 2114.0,
+    "category": "Travel",
+    "age_range": "0-13kg",
+    "tags": [
+      "stroller",
+      "car seat",
+      "travel system",
+      "newborn",
+      "infant"
+    ],
+    "id": "MW-00036",
+    "in_stock": true,
+    "rating": 4.8,
+    "review_count": 838
+  },
+  {
+    "name": "Maxi-Cosi Pria 85 Convertible Car Seat",
+    "brand": "Maxi-Cosi",
+    "price_aed": 825.0,
+    "category": "Travel",
+    "age_range": "0-4y",
+    "tags": [
+      "car seat",
+      "convertible car seat",
+      "safety",
+      "newborn",
+      "toddler"
+    ],
+    "id": "MW-00037",
+    "in_stock": false,
+    "rating": 4.8,
+    "review_count": 92
+  },
+  {
+    "name": "Chicco Bravo Trio Travel System",
+    "brand": "Chicco",
+    "price_aed": 1609.0,
+    "category": "Travel",
+    "age_range": "0-3y",
+    "tags": [
+      "stroller",
+      "travel system",
+      "pram",
+      "buggy",
+      "newborn"
+    ],
+    "id": "MW-00038",
+    "in_stock": true,
+    "rating": 3.6,
+    "review_count": 790
+  },
+  {
+    "name": "Baby Bjorn Baby Monitor 330A",
+    "brand": "Baby Bjorn",
+    "price_aed": 559.0,
+    "category": "Monitoring",
+    "age_range": "0m+",
+    "tags": [
+      "baby monitor",
+      "audio monitor",
+      "newborn",
+      "sleep monitoring"
+    ],
+    "id": "MW-00039",
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 574
+  },
+  {
+    "name": "Owlet Smart Sock 3 Baby Monitor",
+    "brand": "Owlet",
+    "price_aed": 1302.0,
+    "category": "Monitoring",
+    "age_range": "0-18m",
+    "tags": [
+      "baby monitor",
+      "smart monitor",
+      "oxygen monitoring",
+      "newborn"
+    ],
+    "id": "MW-00040",
+    "in_stock": true,
+    "rating": 4.4,
+    "review_count": 228
+  },
+  {
+    "name": "Chicco Easy Meal High Chair",
+    "brand": "Chicco",
+    "price_aed": 336.0,
+    "category": "Feeding",
+    "age_range": "6m-3y",
+    "tags": [
+      "high chair",
+      "starting solids",
+      "feeding",
+      "weaning"
+    ],
+    "id": "MW-00041",
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 742
+  },
+  {
+    "name": "Munchkin Stay Put Suction Bowl Set (3pk)",
+    "brand": "Munchkin",
+    "price_aed": 96.0,
+    "category": "Feeding",
+    "age_range": "4m+",
+    "tags": [
+      "suction bowl",
+      "weaning",
+      "starting solids",
+      "BPA-free"
+    ],
+    "id": "MW-00042",
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 460
+  },
+  {
+    "name": "BÉABA Babycook Neo Baby Food Maker",
+    "brand": "BÉABA",
+    "price_aed": 628.0,
+    "category": "Feeding",
+    "age_range": "4m+",
+    "tags": [
+      "baby food processor",
+      "steam cooker",
+      "starting solids",
+      "blender"
+    ],
+    "id": "MW-00043",
+    "in_stock": true,
+    "rating": 3.9,
+    "review_count": 77
+  },
+  {
+    "name": "NUK Silicone First Spoons (2pk)",
+    "brand": "NUK",
+    "price_aed": 41.0,
+    "category": "Feeding",
+    "age_range": "4m+",
+    "tags": [
+      "silicone spoon",
+      "weaning spoon",
+      "starting solids"
+    ],
+    "id": "MW-00044",
+    "in_stock": true,
+    "rating": 3.8,
+    "review_count": 237
+  },
+  {
+    "name": "Philips Avent Anti-Colic Bottle (260ml)",
+    "brand": "Philips Avent",
+    "price_aed": 75.0,
+    "category": "Feeding",
+    "age_range": "0m+",
+    "tags": [
+      "bottle",
+      "anti-colic",
+      "newborn",
+      "feeding"
+    ],
+    "id": "MW-00045",
+    "in_stock": true,
+    "rating": 3.6,
+    "review_count": 81
+  },
+  {
+    "name": "Tommee Tippee Sippy Cup (230ml)",
+    "brand": "Tommee Tippee",
+    "price_aed": 53.0,
+    "category": "Feeding",
+    "age_range": "6m+",
+    "tags": [
+      "sippy cup",
+      "straw cup",
+      "starting solids",
+      "weaning"
+    ],
+    "id": "MW-00046",
+    "in_stock": true,
+    "rating": 3.6,
+    "review_count": 255
+  },
+  {
+    "name": "Munchkin Miracle 360 Trainer Cup",
+    "brand": "Munchkin",
+    "price_aed": 86.0,
+    "category": "Feeding",
+    "age_range": "6m+",
+    "tags": [
+      "sippy cup",
+      "trainer cup",
+      "weaning"
+    ],
+    "id": "MW-00047",
+    "in_stock": true,
+    "rating": 4.3,
+    "review_count": 752
+  },
+  {
+    "name": "My Brest Friend Original Nursing Pillow",
+    "brand": "My Brest Friend",
+    "price_aed": 277.0,
+    "category": "Nursing",
+    "age_range": "newborn",
+    "tags": [
+      "nursing pillow",
+      "breastfeeding",
+      "newborn"
+    ],
+    "id": "MW-00048",
+    "in_stock": true,
+    "rating": 4.2,
+    "review_count": 815
+  },
+  {
+    "name": "Medela Pump In Style MaxFlow Breast Pump",
+    "brand": "Medela",
+    "price_aed": 1281.0,
+    "category": "Nursing",
+    "age_range": "newborn+",
+    "tags": [
+      "breast pump",
+      "electric pump",
+      "pumping",
+      "return to work"
+    ],
+    "id": "MW-00049",
+    "in_stock": true,
+    "rating": 3.6,
+    "review_count": 686
+  },
+  {
+    "name": "Haakaa Silicone Manual Breast Pump (150ml)",
+    "brand": "Haakaa",
+    "price_aed": 81.0,
+    "category": "Nursing",
+    "age_range": "newborn+",
+    "tags": [
+      "breast pump",
+      "manual pump",
+      "nursing"
+    ],
+    "id": "MW-00050",
+    "in_stock": true,
+    "rating": 4.2,
+    "review_count": 758
+  },
+  {
+    "name": "Lansinoh Milk Storage Bags (25pk)",
+    "brand": "Lansinoh",
+    "price_aed": 58.0,
+    "category": "Nursing",
+    "age_range": "newborn+",
+    "tags": [
+      "milk storage bags",
+      "pumping",
+      "breastmilk",
+      "return to work"
+    ],
+    "id": "MW-00051",
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 74
+  },
+  {
+    "name": "Medela Nursing Bra — Seamless Comfort",
+    "brand": "Medela",
+    "price_aed": 140.0,
+    "category": "Nursing",
+    "age_range": "nursing",
+    "tags": [
+      "nursing bra",
+      "breastfeeding",
+      "maternity"
+    ],
+    "id": "MW-00052",
+    "in_stock": true,
+    "rating": 4.8,
+    "review_count": 266
+  },
+  {
+    "name": "Graco Pack 'n Play Newborn Bassinet",
+    "brand": "Graco",
+    "price_aed": 525.0,
+    "category": "Sleep",
+    "age_range": "0-3m",
+    "tags": [
+      "bassinet",
+      "newborn sleep",
+      "co-sleeper",
+      "pack n play"
+    ],
+    "id": "MW-00053",
+    "in_stock": true,
+    "rating": 3.7,
+    "review_count": 199
+  },
+  {
+    "name": "Aden + Anais Muslin Swaddle Blankets (4pk)",
+    "brand": "Aden + Anais",
+    "price_aed": 211.0,
+    "category": "Sleep",
+    "age_range": "0-3m",
+    "tags": [
+      "swaddle",
+      "muslin",
+      "newborn",
+      "sleep sack",
+      "swaddle blanket"
+    ],
+    "id": "MW-00054",
+    "in_stock": true,
+    "rating": 4.9,
+    "review_count": 465
+  },
+  {
+    "name": "HALO SleepSack Wearable Blanket (S)",
+    "brand": "HALO",
+    "price_aed": 142.0,
+    "category": "Sleep",
+    "age_range": "0-6m",
+    "tags": [
+      "sleep sack",
+      "wearable blanket",
+      "swaddle",
+      "newborn"
+    ],
+    "id": "MW-00055",
+    "in_stock": true,
+    "rating": 3.6,
+    "review_count": 679
+  },
+  {
+    "name": "Chicco Next2Me Magic Co-Sleeping Crib",
+    "brand": "Chicco",
+    "price_aed": 1069.0,
+    "category": "Sleep",
+    "age_range": "0-6m",
+    "tags": [
+      "crib",
+      "co-sleeper",
+      "bassinet",
+      "newborn sleep"
+    ],
+    "id": "MW-00056",
+    "in_stock": true,
+    "rating": 5.0,
+    "review_count": 783
+  },
+  {
+    "name": "Dreambaby Retractable Gate (76-82cm)",
+    "brand": "Dreambaby",
+    "price_aed": 267.0,
+    "category": "Safety",
+    "age_range": "6m-2y",
+    "tags": [
+      "baby gate",
+      "stair gate",
+      "baby proofing",
+      "crawling"
+    ],
+    "id": "MW-00057",
+    "in_stock": true,
+    "rating": 4.2,
+    "review_count": 230
+  },
+  {
+    "name": "Safety 1st Outlet Plug Covers (36pk)",
+    "brand": "Safety 1st",
+    "price_aed": 43.0,
+    "category": "Safety",
+    "age_range": "6m+",
+    "tags": [
+      "outlet covers",
+      "baby proofing",
+      "electrical safety",
+      "crawling"
+    ],
+    "id": "MW-00058",
+    "in_stock": true,
+    "rating": 3.7,
+    "review_count": 14
+  },
+  {
+    "name": "Dreambaby Foam Corner Guards (4pk)",
+    "brand": "Dreambaby",
+    "price_aed": 47.0,
+    "category": "Safety",
+    "age_range": "6m+",
+    "tags": [
+      "corner guards",
+      "edge guards",
+      "baby proofing",
+      "crawling"
+    ],
+    "id": "MW-00059",
+    "in_stock": true,
+    "rating": 4.7,
+    "review_count": 477
+  },
+  {
+    "name": "Infantino Grow-With-Me 4-in-1 Walker",
+    "brand": "Infantino",
+    "price_aed": 323.0,
+    "category": "Safety",
+    "age_range": "9m-2y",
+    "tags": [
+      "push walker",
+      "walking toy",
+      "baby walker",
+      "pull to stand"
+    ],
+    "id": "MW-00060",
+    "in_stock": true,
+    "rating": 4.6,
+    "review_count": 814
+  },
+  {
+    "name": "Mustela Gentle Cleansing Gel (500ml)",
+    "brand": "Mustela",
+    "price_aed": 84.0,
+    "category": "Skincare",
+    "age_range": "0m+",
+    "tags": [
+      "baby wash",
+      "baby skincare",
+      "gentle cleanser",
+      "newborn"
+    ],
+    "id": "MW-00061",
+    "in_stock": true,
+    "rating": 3.7,
+    "review_count": 315
+  },
+  {
+    "name": "Cetaphil Baby Moisturising Lotion (400ml)",
+    "brand": "Cetaphil",
+    "price_aed": 83.0,
+    "category": "Skincare",
+    "age_range": "0m+",
+    "tags": [
+      "baby lotion",
+      "moisturiser",
+      "baby skincare",
+      "newborn"
+    ],
+    "id": "MW-00062",
+    "in_stock": false,
+    "rating": 4.6,
+    "review_count": 74
+  },
+  {
+    "name": "Angelcare Soft Touch Baby Bath Support",
+    "brand": "Angelcare",
+    "price_aed": 161.0,
+    "category": "Bath",
+    "age_range": "0-6m",
+    "tags": [
+      "bath support",
+      "baby bath",
+      "newborn",
+      "bath seat"
+    ],
+    "id": "MW-00063",
+    "in_stock": false,
+    "rating": 4.4,
+    "review_count": 526
+  },
+  {
+    "name": "Skip Hop Moby Smart Sling 3-Stage Tub",
+    "brand": "Skip Hop",
+    "price_aed": 182.0,
+    "category": "Bath",
+    "age_range": "0-2y",
+    "tags": [
+      "baby bath tub",
+      "bath tub",
+      "bath seat",
+      "bath toys"
+    ],
+    "id": "MW-00064",
+    "in_stock": true,
+    "rating": 3.6,
+    "review_count": 532
+  },
+  {
+    "name": "Skip Hop Vibrant Village Activity Gym",
+    "brand": "Skip Hop",
+    "price_aed": 406.0,
+    "category": "Play",
+    "age_range": "0-12m",
+    "tags": [
+      "play mat",
+      "activity gym",
+      "tummy time",
+      "sensory",
+      "newborn play"
+    ],
+    "id": "MW-00065",
+    "in_stock": true,
+    "rating": 4.4,
+    "review_count": 703
+  },
+  {
+    "name": "Nuby Garden Fresh Fruitsicles Teether (4pk)",
+    "brand": "Nuby",
+    "price_aed": 56.0,
+    "category": "Teething",
+    "age_range": "4m+",
+    "tags": [
+      "teether",
+      "teething toy",
+      "sensory",
+      "BPA-free"
+    ],
+    "id": "MW-00066",
+    "in_stock": true,
+    "rating": 4.9,
+    "review_count": 595
+  },
+  {
+    "name": "Fisher-Price Laugh & Learn Smart Stages Chair",
+    "brand": "Fisher-Price",
+    "price_aed": 205.0,
+    "category": "Play",
+    "age_range": "9m-3y",
+    "tags": [
+      "learning toy",
+      "musical toy",
+      "toddler toy",
+      "educational"
+    ],
+    "id": "MW-00067",
+    "in_stock": true,
+    "rating": 4.4,
+    "review_count": 441
+  },
+  {
+    "name": "Manhattan Toy Winkel Rattle & Sensory Toy",
+    "brand": "Manhattan Toy",
+    "price_aed": 84.0,
+    "category": "Play",
+    "age_range": "3m-2y",
+    "tags": [
+      "rattle",
+      "sensory toy",
+      "teether",
+      "soft toy"
+    ],
+    "id": "MW-00068",
+    "in_stock": true,
+    "rating": 4.0,
+    "review_count": 279
+  },
+  {
+    "name": "VTech Baby Sort & Discover Activity Cube",
+    "brand": "VTech",
+    "price_aed": 138.0,
+    "category": "Play",
+    "age_range": "6m-3y",
+    "tags": [
+      "shape sorter",
+      "stacking toys",
+      "educational",
+      "activity cube"
+    ],
+    "id": "MW-00069",
+    "in_stock": true,
+    "rating": 3.9,
+    "review_count": 417
+  },
+  {
+    "name": "Melissa & Doug Wooden Stacking Rainbow",
+    "brand": "Melissa & Doug",
+    "price_aed": 140.0,
+    "category": "Play",
+    "age_range": "12m+",
+    "tags": [
+      "stacking toys",
+      "wooden toy",
+      "educational",
+      "toddler"
+    ],
+    "id": "MW-00070",
+    "in_stock": true,
+    "rating": 4.2,
+    "review_count": 781
+  },
+  {
+    "name": "Pampers Newborn Nappies Size 1 (84pk)",
+    "brand": "Pampers",
+    "price_aed": 98.0,
+    "category": "Diapering",
+    "age_range": "0-3m",
+    "tags": [
+      "newborn diapers",
+      "nappies",
+      "disposable diapers",
+      "newborn"
+    ],
+    "id": "MW-00071",
+    "in_stock": false,
+    "rating": 4.4,
+    "review_count": 588
+  },
+  {
+    "name": "Huggies Ultra Comfort Newborn Nappies (84pk)",
+    "brand": "Huggies",
+    "price_aed": 79.0,
+    "category": "Diapering",
+    "age_range": "0-3m",
+    "tags": [
+      "newborn diapers",
+      "nappies",
+      "newborn",
+      "diapering"
+    ],
+    "id": "MW-00072",
+    "in_stock": false,
+    "rating": 3.8,
+    "review_count": 283
+  },
+  {
+    "name": "Radio Flyer Classic Red Tricycle",
+    "brand": "Radio Flyer",
+    "price_aed": 389.0,
+    "category": "Outdoor Play",
+    "age_range": "12m-3y",
+    "tags": [
+      "ride-on toys",
+      "tricycle",
+      "outdoor",
+      "toddler"
+    ],
+    "id": "MW-00073",
+    "in_stock": true,
+    "rating": 3.6,
+    "review_count": 262
+  },
+  {
+    "name": "Summer Infant My Fun Potty",
+    "brand": "Summer Infant",
+    "price_aed": 114.0,
+    "category": "Potty Training",
+    "age_range": "18m+",
+    "tags": [
+      "potty training seat",
+      "potty",
+      "toilet training",
+      "toddler"
+    ],
+    "id": "MW-00074",
+    "in_stock": true,
+    "rating": 4.8,
+    "review_count": 732
+  },
+  {
+    "name": "Ergobaby 360 All-Position Baby Carrier",
+    "brand": "Ergobaby",
+    "price_aed": 630.0,
+    "category": "Carriers",
+    "age_range": "0m-4y",
+    "tags": [
+      "baby carrier",
+      "ergonomic carrier",
+      "babywearing"
+    ],
+    "id": "MW-00075",
+    "in_stock": true,
+    "rating": 4.7,
+    "review_count": 553
+  },
+  {
+    "name": "Doona Infant Car Seat + Stroller",
+    "brand": "Doona",
+    "price_aed": 2025.0,
+    "category": "Travel",
+    "age_range": "0-13kg",
+    "tags": [
+      "stroller",
+      "car seat",
+      "travel system",
+      "newborn",
+      "infant"
+    ],
+    "id": "MW-00076",
+    "in_stock": true,
+    "rating": 3.9,
+    "review_count": 691
+  },
+  {
+    "name": "Maxi-Cosi Pria 85 Convertible Car Seat",
+    "brand": "Maxi-Cosi",
+    "price_aed": 943.0,
+    "category": "Travel",
+    "age_range": "0-4y",
+    "tags": [
+      "car seat",
+      "convertible car seat",
+      "safety",
+      "newborn",
+      "toddler"
+    ],
+    "id": "MW-00077",
+    "in_stock": true,
+    "rating": 3.9,
+    "review_count": 121
+  },
+  {
+    "name": "Chicco Bravo Trio Travel System",
+    "brand": "Chicco",
+    "price_aed": 1669.0,
+    "category": "Travel",
+    "age_range": "0-3y",
+    "tags": [
+      "stroller",
+      "travel system",
+      "pram",
+      "buggy",
+      "newborn"
+    ],
+    "id": "MW-00078",
+    "in_stock": true,
+    "rating": 3.9,
+    "review_count": 227
+  },
+  {
+    "name": "Baby Bjorn Baby Monitor 330A",
+    "brand": "Baby Bjorn",
+    "price_aed": 600.0,
+    "category": "Monitoring",
+    "age_range": "0m+",
+    "tags": [
+      "baby monitor",
+      "audio monitor",
+      "newborn",
+      "sleep monitoring"
+    ],
+    "id": "MW-00079",
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 282
+  },
+  {
+    "name": "Owlet Smart Sock 3 Baby Monitor",
+    "brand": "Owlet",
+    "price_aed": 1101.0,
+    "category": "Monitoring",
+    "age_range": "0-18m",
+    "tags": [
+      "baby monitor",
+      "smart monitor",
+      "oxygen monitoring",
+      "newborn"
+    ],
+    "id": "MW-00080",
+    "in_stock": true,
+    "rating": 4.9,
+    "review_count": 64
+  },
+  {
+    "name": "Chicco Easy Meal High Chair",
+    "brand": "Chicco",
+    "price_aed": 337.0,
+    "category": "Feeding",
+    "age_range": "6m-3y",
+    "tags": [
+      "high chair",
+      "starting solids",
+      "feeding",
+      "weaning"
+    ],
+    "id": "MW-00081",
+    "in_stock": true,
+    "rating": 3.9,
+    "review_count": 15
+  },
+  {
+    "name": "Munchkin Stay Put Suction Bowl Set (3pk)",
+    "brand": "Munchkin",
+    "price_aed": 93.0,
+    "category": "Feeding",
+    "age_range": "4m+",
+    "tags": [
+      "suction bowl",
+      "weaning",
+      "starting solids",
+      "BPA-free"
+    ],
+    "id": "MW-00082",
+    "in_stock": true,
+    "rating": 5.0,
+    "review_count": 177
+  },
+  {
+    "name": "BÉABA Babycook Neo Baby Food Maker",
+    "brand": "BÉABA",
+    "price_aed": 599.0,
+    "category": "Feeding",
+    "age_range": "4m+",
+    "tags": [
+      "baby food processor",
+      "steam cooker",
+      "starting solids",
+      "blender"
+    ],
+    "id": "MW-00083",
+    "in_stock": true,
+    "rating": 4.1,
+    "review_count": 21
+  },
+  {
+    "name": "NUK Silicone First Spoons (2pk)",
+    "brand": "NUK",
+    "price_aed": 45.0,
+    "category": "Feeding",
+    "age_range": "4m+",
+    "tags": [
+      "silicone spoon",
+      "weaning spoon",
+      "starting solids"
+    ],
+    "id": "MW-00084",
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 164
+  },
+  {
+    "name": "Philips Avent Anti-Colic Bottle (260ml)",
+    "brand": "Philips Avent",
+    "price_aed": 68.0,
+    "category": "Feeding",
+    "age_range": "0m+",
+    "tags": [
+      "bottle",
+      "anti-colic",
+      "newborn",
+      "feeding"
+    ],
+    "id": "MW-00085",
+    "in_stock": true,
+    "rating": 4.4,
+    "review_count": 163
+  },
+  {
+    "name": "Tommee Tippee Sippy Cup (230ml)",
+    "brand": "Tommee Tippee",
+    "price_aed": 60.0,
+    "category": "Feeding",
+    "age_range": "6m+",
+    "tags": [
+      "sippy cup",
+      "straw cup",
+      "starting solids",
+      "weaning"
+    ],
+    "id": "MW-00086",
+    "in_stock": false,
+    "rating": 4.0,
+    "review_count": 827
+  },
+  {
+    "name": "Munchkin Miracle 360 Trainer Cup",
+    "brand": "Munchkin",
+    "price_aed": 75.0,
+    "category": "Feeding",
+    "age_range": "6m+",
+    "tags": [
+      "sippy cup",
+      "trainer cup",
+      "weaning"
+    ],
+    "id": "MW-00087",
+    "in_stock": false,
+    "rating": 4.0,
+    "review_count": 710
+  },
+  {
+    "name": "My Brest Friend Original Nursing Pillow",
+    "brand": "My Brest Friend",
+    "price_aed": 305.0,
+    "category": "Nursing",
+    "age_range": "newborn",
+    "tags": [
+      "nursing pillow",
+      "breastfeeding",
+      "newborn"
+    ],
+    "id": "MW-00088",
+    "in_stock": true,
+    "rating": 4.7,
+    "review_count": 428
+  },
+  {
+    "name": "Medela Pump In Style MaxFlow Breast Pump",
+    "brand": "Medela",
+    "price_aed": 1394.0,
+    "category": "Nursing",
+    "age_range": "newborn+",
+    "tags": [
+      "breast pump",
+      "electric pump",
+      "pumping",
+      "return to work"
+    ],
+    "id": "MW-00089",
+    "in_stock": true,
+    "rating": 4.9,
+    "review_count": 254
+  },
+  {
+    "name": "Haakaa Silicone Manual Breast Pump (150ml)",
+    "brand": "Haakaa",
+    "price_aed": 81.0,
+    "category": "Nursing",
+    "age_range": "newborn+",
+    "tags": [
+      "breast pump",
+      "manual pump",
+      "nursing"
+    ],
+    "id": "MW-00090",
+    "in_stock": true,
+    "rating": 4.7,
+    "review_count": 434
+  },
+  {
+    "name": "Lansinoh Milk Storage Bags (25pk)",
+    "brand": "Lansinoh",
+    "price_aed": 63.0,
+    "category": "Nursing",
+    "age_range": "newborn+",
+    "tags": [
+      "milk storage bags",
+      "pumping",
+      "breastmilk",
+      "return to work"
+    ],
+    "id": "MW-00091",
+    "in_stock": true,
+    "rating": 4.0,
+    "review_count": 433
+  },
+  {
+    "name": "Medela Nursing Bra — Seamless Comfort",
+    "brand": "Medela",
+    "price_aed": 139.0,
+    "category": "Nursing",
+    "age_range": "nursing",
+    "tags": [
+      "nursing bra",
+      "breastfeeding",
+      "maternity"
+    ],
+    "id": "MW-00092",
+    "in_stock": true,
+    "rating": 4.7,
+    "review_count": 285
+  },
+  {
+    "name": "Graco Pack 'n Play Newborn Bassinet",
+    "brand": "Graco",
+    "price_aed": 588.0,
+    "category": "Sleep",
+    "age_range": "0-3m",
+    "tags": [
+      "bassinet",
+      "newborn sleep",
+      "co-sleeper",
+      "pack n play"
+    ],
+    "id": "MW-00093",
+    "in_stock": true,
+    "rating": 4.1,
+    "review_count": 51
+  },
+  {
+    "name": "Aden + Anais Muslin Swaddle Blankets (4pk)",
+    "brand": "Aden + Anais",
+    "price_aed": 193.0,
+    "category": "Sleep",
+    "age_range": "0-3m",
+    "tags": [
+      "swaddle",
+      "muslin",
+      "newborn",
+      "sleep sack",
+      "swaddle blanket"
+    ],
+    "id": "MW-00094",
+    "in_stock": true,
+    "rating": 4.7,
+    "review_count": 483
+  },
+  {
+    "name": "HALO SleepSack Wearable Blanket (S)",
+    "brand": "HALO",
+    "price_aed": 117.0,
+    "category": "Sleep",
+    "age_range": "0-6m",
+    "tags": [
+      "sleep sack",
+      "wearable blanket",
+      "swaddle",
+      "newborn"
+    ],
+    "id": "MW-00095",
+    "in_stock": true,
+    "rating": 4.8,
+    "review_count": 240
+  },
+  {
+    "name": "Chicco Next2Me Magic Co-Sleeping Crib",
+    "brand": "Chicco",
+    "price_aed": 1092.0,
+    "category": "Sleep",
+    "age_range": "0-6m",
+    "tags": [
+      "crib",
+      "co-sleeper",
+      "bassinet",
+      "newborn sleep"
+    ],
+    "id": "MW-00096",
+    "in_stock": true,
+    "rating": 4.0,
+    "review_count": 83
+  },
+  {
+    "name": "Dreambaby Retractable Gate (76-82cm)",
+    "brand": "Dreambaby",
+    "price_aed": 258.0,
+    "category": "Safety",
+    "age_range": "6m-2y",
+    "tags": [
+      "baby gate",
+      "stair gate",
+      "baby proofing",
+      "crawling"
+    ],
+    "id": "MW-00097",
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 421
+  },
+  {
+    "name": "Safety 1st Outlet Plug Covers (36pk)",
+    "brand": "Safety 1st",
+    "price_aed": 36.0,
+    "category": "Safety",
+    "age_range": "6m+",
+    "tags": [
+      "outlet covers",
+      "baby proofing",
+      "electrical safety",
+      "crawling"
+    ],
+    "id": "MW-00098",
+    "in_stock": true,
+    "rating": 4.0,
+    "review_count": 40
+  },
+  {
+    "name": "Dreambaby Foam Corner Guards (4pk)",
+    "brand": "Dreambaby",
+    "price_aed": 44.0,
+    "category": "Safety",
+    "age_range": "6m+",
+    "tags": [
+      "corner guards",
+      "edge guards",
+      "baby proofing",
+      "crawling"
+    ],
+    "id": "MW-00099",
+    "in_stock": true,
+    "rating": 3.8,
+    "review_count": 283
+  },
+  {
+    "name": "Infantino Grow-With-Me 4-in-1 Walker",
+    "brand": "Infantino",
+    "price_aed": 307.0,
+    "category": "Safety",
+    "age_range": "9m-2y",
+    "tags": [
+      "push walker",
+      "walking toy",
+      "baby walker",
+      "pull to stand"
+    ],
+    "id": "MW-00100",
+    "in_stock": true,
+    "rating": 4.0,
+    "review_count": 817
+  },
+  {
+    "name": "Mustela Gentle Cleansing Gel (500ml)",
+    "brand": "Mustela",
+    "price_aed": 96.0,
+    "category": "Skincare",
+    "age_range": "0m+",
+    "tags": [
+      "baby wash",
+      "baby skincare",
+      "gentle cleanser",
+      "newborn"
+    ],
+    "id": "MW-00101",
+    "in_stock": true,
+    "rating": 4.3,
+    "review_count": 406
+  },
+  {
+    "name": "Cetaphil Baby Moisturising Lotion (400ml)",
+    "brand": "Cetaphil",
+    "price_aed": 71.0,
+    "category": "Skincare",
+    "age_range": "0m+",
+    "tags": [
+      "baby lotion",
+      "moisturiser",
+      "baby skincare",
+      "newborn"
+    ],
+    "id": "MW-00102",
+    "in_stock": true,
+    "rating": 3.6,
+    "review_count": 458
+  },
+  {
+    "name": "Angelcare Soft Touch Baby Bath Support",
+    "brand": "Angelcare",
+    "price_aed": 162.0,
+    "category": "Bath",
+    "age_range": "0-6m",
+    "tags": [
+      "bath support",
+      "baby bath",
+      "newborn",
+      "bath seat"
+    ],
+    "id": "MW-00103",
+    "in_stock": true,
+    "rating": 4.3,
+    "review_count": 748
+  },
+  {
+    "name": "Skip Hop Moby Smart Sling 3-Stage Tub",
+    "brand": "Skip Hop",
+    "price_aed": 182.0,
+    "category": "Bath",
+    "age_range": "0-2y",
+    "tags": [
+      "baby bath tub",
+      "bath tub",
+      "bath seat",
+      "bath toys"
+    ],
+    "id": "MW-00104",
+    "in_stock": true,
+    "rating": 3.8,
+    "review_count": 453
+  },
+  {
+    "name": "Skip Hop Vibrant Village Activity Gym",
+    "brand": "Skip Hop",
+    "price_aed": 391.0,
+    "category": "Play",
+    "age_range": "0-12m",
+    "tags": [
+      "play mat",
+      "activity gym",
+      "tummy time",
+      "sensory",
+      "newborn play"
+    ],
+    "id": "MW-00105",
+    "in_stock": true,
+    "rating": 4.0,
+    "review_count": 333
+  },
+  {
+    "name": "Nuby Garden Fresh Fruitsicles Teether (4pk)",
+    "brand": "Nuby",
+    "price_aed": 57.0,
+    "category": "Teething",
+    "age_range": "4m+",
+    "tags": [
+      "teether",
+      "teething toy",
+      "sensory",
+      "BPA-free"
+    ],
+    "id": "MW-00106",
+    "in_stock": true,
+    "rating": 4.9,
+    "review_count": 531
+  },
+  {
+    "name": "Fisher-Price Laugh & Learn Smart Stages Chair",
+    "brand": "Fisher-Price",
+    "price_aed": 201.0,
+    "category": "Play",
+    "age_range": "9m-3y",
+    "tags": [
+      "learning toy",
+      "musical toy",
+      "toddler toy",
+      "educational"
+    ],
+    "id": "MW-00107",
+    "in_stock": true,
+    "rating": 4.1,
+    "review_count": 314
+  },
+  {
+    "name": "Manhattan Toy Winkel Rattle & Sensory Toy",
+    "brand": "Manhattan Toy",
+    "price_aed": 92.0,
+    "category": "Play",
+    "age_range": "3m-2y",
+    "tags": [
+      "rattle",
+      "sensory toy",
+      "teether",
+      "soft toy"
+    ],
+    "id": "MW-00108",
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 400
+  },
+  {
+    "name": "VTech Baby Sort & Discover Activity Cube",
+    "brand": "VTech",
+    "price_aed": 146.0,
+    "category": "Play",
+    "age_range": "6m-3y",
+    "tags": [
+      "shape sorter",
+      "stacking toys",
+      "educational",
+      "activity cube"
+    ],
+    "id": "MW-00109",
+    "in_stock": true,
+    "rating": 4.4,
+    "review_count": 320
+  },
+  {
+    "name": "Melissa & Doug Wooden Stacking Rainbow",
+    "brand": "Melissa & Doug",
+    "price_aed": 127.0,
+    "category": "Play",
+    "age_range": "12m+",
+    "tags": [
+      "stacking toys",
+      "wooden toy",
+      "educational",
+      "toddler"
+    ],
+    "id": "MW-00110",
+    "in_stock": true,
+    "rating": 4.0,
+    "review_count": 227
+  },
+  {
+    "name": "Pampers Newborn Nappies Size 1 (84pk)",
+    "brand": "Pampers",
+    "price_aed": 88.0,
+    "category": "Diapering",
+    "age_range": "0-3m",
+    "tags": [
+      "newborn diapers",
+      "nappies",
+      "disposable diapers",
+      "newborn"
+    ],
+    "id": "MW-00111",
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 488
+  },
+  {
+    "name": "Huggies Ultra Comfort Newborn Nappies (84pk)",
+    "brand": "Huggies",
+    "price_aed": 92.0,
+    "category": "Diapering",
+    "age_range": "0-3m",
+    "tags": [
+      "newborn diapers",
+      "nappies",
+      "newborn",
+      "diapering"
+    ],
+    "id": "MW-00112",
+    "in_stock": true,
+    "rating": 4.3,
+    "review_count": 824
+  },
+  {
+    "name": "Radio Flyer Classic Red Tricycle",
+    "brand": "Radio Flyer",
+    "price_aed": 382.0,
+    "category": "Outdoor Play",
+    "age_range": "12m-3y",
+    "tags": [
+      "ride-on toys",
+      "tricycle",
+      "outdoor",
+      "toddler"
+    ],
+    "id": "MW-00113",
+    "in_stock": true,
+    "rating": 3.8,
+    "review_count": 98
+  },
+  {
+    "name": "Summer Infant My Fun Potty",
+    "brand": "Summer Infant",
+    "price_aed": 127.0,
+    "category": "Potty Training",
+    "age_range": "18m+",
+    "tags": [
+      "potty training seat",
+      "potty",
+      "toilet training",
+      "toddler"
+    ],
+    "id": "MW-00114",
+    "in_stock": true,
+    "rating": 4.4,
+    "review_count": 107
+  },
+  {
+    "name": "Ergobaby 360 All-Position Baby Carrier",
+    "brand": "Ergobaby",
+    "price_aed": 742.0,
+    "category": "Carriers",
+    "age_range": "0m-4y",
+    "tags": [
+      "baby carrier",
+      "ergonomic carrier",
+      "babywearing"
+    ],
+    "id": "MW-00115",
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 242
+  },
+  {
+    "name": "Doona Infant Car Seat + Stroller",
+    "brand": "Doona",
+    "price_aed": 2248.0,
+    "category": "Travel",
+    "age_range": "0-13kg",
+    "tags": [
+      "stroller",
+      "car seat",
+      "travel system",
+      "newborn",
+      "infant"
+    ],
+    "id": "MW-00116",
+    "in_stock": true,
+    "rating": 3.6,
+    "review_count": 498
+  },
+  {
+    "name": "Maxi-Cosi Pria 85 Convertible Car Seat",
+    "brand": "Maxi-Cosi",
+    "price_aed": 913.0,
+    "category": "Travel",
+    "age_range": "0-4y",
+    "tags": [
+      "car seat",
+      "convertible car seat",
+      "safety",
+      "newborn",
+      "toddler"
+    ],
+    "id": "MW-00117",
+    "in_stock": true,
+    "rating": 4.2,
+    "review_count": 656
+  },
+  {
+    "name": "Chicco Bravo Trio Travel System",
+    "brand": "Chicco",
+    "price_aed": 1517.0,
+    "category": "Travel",
+    "age_range": "0-3y",
+    "tags": [
+      "stroller",
+      "travel system",
+      "pram",
+      "buggy",
+      "newborn"
+    ],
+    "id": "MW-00118",
+    "in_stock": true,
+    "rating": 4.1,
+    "review_count": 421
+  },
+  {
+    "name": "Baby Bjorn Baby Monitor 330A",
+    "brand": "Baby Bjorn",
+    "price_aed": 642.0,
+    "category": "Monitoring",
+    "age_range": "0m+",
+    "tags": [
+      "baby monitor",
+      "audio monitor",
+      "newborn",
+      "sleep monitoring"
+    ],
+    "id": "MW-00119",
+    "in_stock": true,
+    "rating": 3.5,
+    "review_count": 780
+  },
+  {
+    "name": "Owlet Smart Sock 3 Baby Monitor",
+    "brand": "Owlet",
+    "price_aed": 1121.0,
+    "category": "Monitoring",
+    "age_range": "0-18m",
+    "tags": [
+      "baby monitor",
+      "smart monitor",
+      "oxygen monitoring",
+      "newborn"
+    ],
+    "id": "MW-00120",
+    "in_stock": true,
+    "rating": 4.7,
+    "review_count": 236
+  },
+  {
+    "name": "Chicco Easy Meal High Chair",
+    "brand": "Chicco",
+    "price_aed": 353.0,
+    "category": "Feeding",
+    "age_range": "6m-3y",
+    "tags": [
+      "high chair",
+      "starting solids",
+      "feeding",
+      "weaning"
+    ],
+    "id": "MW-00121",
+    "in_stock": true,
+    "rating": 4.3,
+    "review_count": 63
+  },
+  {
+    "name": "Munchkin Stay Put Suction Bowl Set (3pk)",
+    "brand": "Munchkin",
+    "price_aed": 94.0,
+    "category": "Feeding",
+    "age_range": "4m+",
+    "tags": [
+      "suction bowl",
+      "weaning",
+      "starting solids",
+      "BPA-free"
+    ],
+    "id": "MW-00122",
+    "in_stock": true,
+    "rating": 3.7,
+    "review_count": 148
+  },
+  {
+    "name": "BÉABA Babycook Neo Baby Food Maker",
+    "brand": "BÉABA",
+    "price_aed": 625.0,
+    "category": "Feeding",
+    "age_range": "4m+",
+    "tags": [
+      "baby food processor",
+      "steam cooker",
+      "starting solids",
+      "blender"
+    ],
+    "id": "MW-00123",
+    "in_stock": true,
+    "rating": 5.0,
+    "review_count": 621
+  },
+  {
+    "name": "NUK Silicone First Spoons (2pk)",
+    "brand": "NUK",
+    "price_aed": 49.0,
+    "category": "Feeding",
+    "age_range": "4m+",
+    "tags": [
+      "silicone spoon",
+      "weaning spoon",
+      "starting solids"
+    ],
+    "id": "MW-00124",
+    "in_stock": true,
+    "rating": 4.2,
+    "review_count": 748
+  },
+  {
+    "name": "Philips Avent Anti-Colic Bottle (260ml)",
+    "brand": "Philips Avent",
+    "price_aed": 74.0,
+    "category": "Feeding",
+    "age_range": "0m+",
+    "tags": [
+      "bottle",
+      "anti-colic",
+      "newborn",
+      "feeding"
+    ],
+    "id": "MW-00125",
+    "in_stock": true,
+    "rating": 4.9,
+    "review_count": 468
+  },
+  {
+    "name": "Tommee Tippee Sippy Cup (230ml)",
+    "brand": "Tommee Tippee",
+    "price_aed": 58.0,
+    "category": "Feeding",
+    "age_range": "6m+",
+    "tags": [
+      "sippy cup",
+      "straw cup",
+      "starting solids",
+      "weaning"
+    ],
+    "id": "MW-00126",
+    "in_stock": true,
+    "rating": 4.2,
+    "review_count": 277
+  },
+  {
+    "name": "Munchkin Miracle 360 Trainer Cup",
+    "brand": "Munchkin",
+    "price_aed": 79.0,
+    "category": "Feeding",
+    "age_range": "6m+",
+    "tags": [
+      "sippy cup",
+      "trainer cup",
+      "weaning"
+    ],
+    "id": "MW-00127",
+    "in_stock": true,
+    "rating": 3.9,
+    "review_count": 808
+  },
+  {
+    "name": "My Brest Friend Original Nursing Pillow",
+    "brand": "My Brest Friend",
+    "price_aed": 291.0,
+    "category": "Nursing",
+    "age_range": "newborn",
+    "tags": [
+      "nursing pillow",
+      "breastfeeding",
+      "newborn"
+    ],
+    "id": "MW-00128",
+    "in_stock": true,
+    "rating": 3.9,
+    "review_count": 91
+  },
+  {
+    "name": "Medela Pump In Style MaxFlow Breast Pump",
+    "brand": "Medela",
+    "price_aed": 1190.0,
+    "category": "Nursing",
+    "age_range": "newborn+",
+    "tags": [
+      "breast pump",
+      "electric pump",
+      "pumping",
+      "return to work"
+    ],
+    "id": "MW-00129",
+    "in_stock": true,
+    "rating": 4.0,
+    "review_count": 565
+  },
+  {
+    "name": "Haakaa Silicone Manual Breast Pump (150ml)",
+    "brand": "Haakaa",
+    "price_aed": 93.0,
+    "category": "Nursing",
+    "age_range": "newborn+",
+    "tags": [
+      "breast pump",
+      "manual pump",
+      "nursing"
+    ],
+    "id": "MW-00130",
+    "in_stock": true,
+    "rating": 4.1,
+    "review_count": 168
+  },
+  {
+    "name": "Lansinoh Milk Storage Bags (25pk)",
+    "brand": "Lansinoh",
+    "price_aed": 59.0,
+    "category": "Nursing",
+    "age_range": "newborn+",
+    "tags": [
+      "milk storage bags",
+      "pumping",
+      "breastmilk",
+      "return to work"
+    ],
+    "id": "MW-00131",
+    "in_stock": false,
+    "rating": 4.1,
+    "review_count": 567
+  },
+  {
+    "name": "Medela Nursing Bra — Seamless Comfort",
+    "brand": "Medela",
+    "price_aed": 161.0,
+    "category": "Nursing",
+    "age_range": "nursing",
+    "tags": [
+      "nursing bra",
+      "breastfeeding",
+      "maternity"
+    ],
+    "id": "MW-00132",
+    "in_stock": false,
+    "rating": 4.7,
+    "review_count": 410
+  },
+  {
+    "name": "Graco Pack 'n Play Newborn Bassinet",
+    "brand": "Graco",
+    "price_aed": 557.0,
+    "category": "Sleep",
+    "age_range": "0-3m",
+    "tags": [
+      "bassinet",
+      "newborn sleep",
+      "co-sleeper",
+      "pack n play"
+    ],
+    "id": "MW-00133",
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 795
+  },
+  {
+    "name": "Aden + Anais Muslin Swaddle Blankets (4pk)",
+    "brand": "Aden + Anais",
+    "price_aed": 209.0,
+    "category": "Sleep",
+    "age_range": "0-3m",
+    "tags": [
+      "swaddle",
+      "muslin",
+      "newborn",
+      "sleep sack",
+      "swaddle blanket"
+    ],
+    "id": "MW-00134",
+    "in_stock": true,
+    "rating": 4.9,
+    "review_count": 317
+  },
+  {
+    "name": "HALO SleepSack Wearable Blanket (S)",
+    "brand": "HALO",
+    "price_aed": 130.0,
+    "category": "Sleep",
+    "age_range": "0-6m",
+    "tags": [
+      "sleep sack",
+      "wearable blanket",
+      "swaddle",
+      "newborn"
+    ],
+    "id": "MW-00135",
+    "in_stock": true,
+    "rating": 4.9,
+    "review_count": 441
+  },
+  {
+    "name": "Chicco Next2Me Magic Co-Sleeping Crib",
+    "brand": "Chicco",
+    "price_aed": 997.0,
+    "category": "Sleep",
+    "age_range": "0-6m",
+    "tags": [
+      "crib",
+      "co-sleeper",
+      "bassinet",
+      "newborn sleep"
+    ],
+    "id": "MW-00136",
+    "in_stock": true,
+    "rating": 4.7,
+    "review_count": 237
+  },
+  {
+    "name": "Dreambaby Retractable Gate (76-82cm)",
+    "brand": "Dreambaby",
+    "price_aed": 241.0,
+    "category": "Safety",
+    "age_range": "6m-2y",
+    "tags": [
+      "baby gate",
+      "stair gate",
+      "baby proofing",
+      "crawling"
+    ],
+    "id": "MW-00137",
+    "in_stock": true,
+    "rating": 4.2,
+    "review_count": 410
+  },
+  {
+    "name": "Safety 1st Outlet Plug Covers (36pk)",
+    "brand": "Safety 1st",
+    "price_aed": 42.0,
+    "category": "Safety",
+    "age_range": "6m+",
+    "tags": [
+      "outlet covers",
+      "baby proofing",
+      "electrical safety",
+      "crawling"
+    ],
+    "id": "MW-00138",
+    "in_stock": true,
+    "rating": 4.1,
+    "review_count": 181
+  },
+  {
+    "name": "Dreambaby Foam Corner Guards (4pk)",
+    "brand": "Dreambaby",
+    "price_aed": 44.0,
+    "category": "Safety",
+    "age_range": "6m+",
+    "tags": [
+      "corner guards",
+      "edge guards",
+      "baby proofing",
+      "crawling"
+    ],
+    "id": "MW-00139",
+    "in_stock": true,
+    "rating": 5.0,
+    "review_count": 558
+  },
+  {
+    "name": "Infantino Grow-With-Me 4-in-1 Walker",
+    "brand": "Infantino",
+    "price_aed": 292.0,
+    "category": "Safety",
+    "age_range": "9m-2y",
+    "tags": [
+      "push walker",
+      "walking toy",
+      "baby walker",
+      "pull to stand"
+    ],
+    "id": "MW-00140",
+    "in_stock": true,
+    "rating": 4.3,
+    "review_count": 39
+  },
+  {
+    "name": "Mustela Gentle Cleansing Gel (500ml)",
+    "brand": "Mustela",
+    "price_aed": 81.0,
+    "category": "Skincare",
+    "age_range": "0m+",
+    "tags": [
+      "baby wash",
+      "baby skincare",
+      "gentle cleanser",
+      "newborn"
+    ],
+    "id": "MW-00141",
+    "in_stock": true,
+    "rating": 4.8,
+    "review_count": 198
+  },
+  {
+    "name": "Cetaphil Baby Moisturising Lotion (400ml)",
+    "brand": "Cetaphil",
+    "price_aed": 76.0,
+    "category": "Skincare",
+    "age_range": "0m+",
+    "tags": [
+      "baby lotion",
+      "moisturiser",
+      "baby skincare",
+      "newborn"
+    ],
+    "id": "MW-00142",
+    "in_stock": true,
+    "rating": 3.8,
+    "review_count": 346
+  },
+  {
+    "name": "Angelcare Soft Touch Baby Bath Support",
+    "brand": "Angelcare",
+    "price_aed": 142.0,
+    "category": "Bath",
+    "age_range": "0-6m",
+    "tags": [
+      "bath support",
+      "baby bath",
+      "newborn",
+      "bath seat"
+    ],
+    "id": "MW-00143",
+    "in_stock": true,
+    "rating": 3.9,
+    "review_count": 443
+  },
+  {
+    "name": "Skip Hop Moby Smart Sling 3-Stage Tub",
+    "brand": "Skip Hop",
+    "price_aed": 181.0,
+    "category": "Bath",
+    "age_range": "0-2y",
+    "tags": [
+      "baby bath tub",
+      "bath tub",
+      "bath seat",
+      "bath toys"
+    ],
+    "id": "MW-00144",
+    "in_stock": false,
+    "rating": 3.5,
+    "review_count": 564
+  },
+  {
+    "name": "Skip Hop Vibrant Village Activity Gym",
+    "brand": "Skip Hop",
+    "price_aed": 400.0,
+    "category": "Play",
+    "age_range": "0-12m",
+    "tags": [
+      "play mat",
+      "activity gym",
+      "tummy time",
+      "sensory",
+      "newborn play"
+    ],
+    "id": "MW-00145",
+    "in_stock": true,
+    "rating": 3.8,
+    "review_count": 82
+  },
+  {
+    "name": "Nuby Garden Fresh Fruitsicles Teether (4pk)",
+    "brand": "Nuby",
+    "price_aed": 55.0,
+    "category": "Teething",
+    "age_range": "4m+",
+    "tags": [
+      "teether",
+      "teething toy",
+      "sensory",
+      "BPA-free"
+    ],
+    "id": "MW-00146",
+    "in_stock": true,
+    "rating": 4.6,
+    "review_count": 265
+  },
+  {
+    "name": "Fisher-Price Laugh & Learn Smart Stages Chair",
+    "brand": "Fisher-Price",
+    "price_aed": 198.0,
+    "category": "Play",
+    "age_range": "9m-3y",
+    "tags": [
+      "learning toy",
+      "musical toy",
+      "toddler toy",
+      "educational"
+    ],
+    "id": "MW-00147",
+    "in_stock": false,
+    "rating": 3.7,
+    "review_count": 141
+  },
+  {
+    "name": "Manhattan Toy Winkel Rattle & Sensory Toy",
+    "brand": "Manhattan Toy",
+    "price_aed": 93.0,
+    "category": "Play",
+    "age_range": "3m-2y",
+    "tags": [
+      "rattle",
+      "sensory toy",
+      "teether",
+      "soft toy"
+    ],
+    "id": "MW-00148",
+    "in_stock": true,
+    "rating": 4.9,
+    "review_count": 488
+  },
+  {
+    "name": "VTech Baby Sort & Discover Activity Cube",
+    "brand": "VTech",
+    "price_aed": 163.0,
+    "category": "Play",
+    "age_range": "6m-3y",
+    "tags": [
+      "shape sorter",
+      "stacking toys",
+      "educational",
+      "activity cube"
+    ],
+    "id": "MW-00149",
+    "in_stock": true,
+    "rating": 3.8,
+    "review_count": 633
+  },
+  {
+    "name": "Melissa & Doug Wooden Stacking Rainbow",
+    "brand": "Melissa & Doug",
+    "price_aed": 141.0,
+    "category": "Play",
+    "age_range": "12m+",
+    "tags": [
+      "stacking toys",
+      "wooden toy",
+      "educational",
+      "toddler"
+    ],
+    "id": "MW-00150",
+    "in_stock": true,
+    "rating": 4.7,
+    "review_count": 179
+  },
+  {
+    "name": "Pampers Newborn Nappies Size 1 (84pk)",
+    "brand": "Pampers",
+    "price_aed": 90.0,
+    "category": "Diapering",
+    "age_range": "0-3m",
+    "tags": [
+      "newborn diapers",
+      "nappies",
+      "disposable diapers",
+      "newborn"
+    ],
+    "id": "MW-00151",
+    "in_stock": true,
+    "rating": 3.5,
+    "review_count": 331
+  },
+  {
+    "name": "Huggies Ultra Comfort Newborn Nappies (84pk)",
+    "brand": "Huggies",
+    "price_aed": 80.0,
+    "category": "Diapering",
+    "age_range": "0-3m",
+    "tags": [
+      "newborn diapers",
+      "nappies",
+      "newborn",
+      "diapering"
+    ],
+    "id": "MW-00152",
+    "in_stock": true,
+    "rating": 4.1,
+    "review_count": 744
+  },
+  {
+    "name": "Radio Flyer Classic Red Tricycle",
+    "brand": "Radio Flyer",
+    "price_aed": 367.0,
+    "category": "Outdoor Play",
+    "age_range": "12m-3y",
+    "tags": [
+      "ride-on toys",
+      "tricycle",
+      "outdoor",
+      "toddler"
+    ],
+    "id": "MW-00153",
+    "in_stock": true,
+    "rating": 4.7,
+    "review_count": 260
+  },
+  {
+    "name": "Summer Infant My Fun Potty",
+    "brand": "Summer Infant",
+    "price_aed": 126.0,
+    "category": "Potty Training",
+    "age_range": "18m+",
+    "tags": [
+      "potty training seat",
+      "potty",
+      "toilet training",
+      "toddler"
+    ],
+    "id": "MW-00154",
+    "in_stock": true,
+    "rating": 4.8,
+    "review_count": 626
+  },
+  {
+    "name": "Ergobaby 360 All-Position Baby Carrier",
+    "brand": "Ergobaby",
+    "price_aed": 678.0,
+    "category": "Carriers",
+    "age_range": "0m-4y",
+    "tags": [
+      "baby carrier",
+      "ergonomic carrier",
+      "babywearing"
+    ],
+    "id": "MW-00155",
+    "in_stock": true,
+    "rating": 4.3,
+    "review_count": 54
+  },
+  {
+    "name": "Doona Infant Car Seat + Stroller",
+    "brand": "Doona",
+    "price_aed": 2264.0,
+    "category": "Travel",
+    "age_range": "0-13kg",
+    "tags": [
+      "stroller",
+      "car seat",
+      "travel system",
+      "newborn",
+      "infant"
+    ],
+    "id": "MW-00156",
+    "in_stock": true,
+    "rating": 4.1,
+    "review_count": 530
+  },
+  {
+    "name": "Maxi-Cosi Pria 85 Convertible Car Seat",
+    "brand": "Maxi-Cosi",
+    "price_aed": 828.0,
+    "category": "Travel",
+    "age_range": "0-4y",
+    "tags": [
+      "car seat",
+      "convertible car seat",
+      "safety",
+      "newborn",
+      "toddler"
+    ],
+    "id": "MW-00157",
+    "in_stock": false,
+    "rating": 4.1,
+    "review_count": 513
+  },
+  {
+    "name": "Chicco Bravo Trio Travel System",
+    "brand": "Chicco",
+    "price_aed": 1665.0,
+    "category": "Travel",
+    "age_range": "0-3y",
+    "tags": [
+      "stroller",
+      "travel system",
+      "pram",
+      "buggy",
+      "newborn"
+    ],
+    "id": "MW-00158",
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 482
+  },
+  {
+    "name": "Baby Bjorn Baby Monitor 330A",
+    "brand": "Baby Bjorn",
+    "price_aed": 571.0,
+    "category": "Monitoring",
+    "age_range": "0m+",
+    "tags": [
+      "baby monitor",
+      "audio monitor",
+      "newborn",
+      "sleep monitoring"
+    ],
+    "id": "MW-00159",
+    "in_stock": true,
+    "rating": 4.6,
+    "review_count": 678
+  },
+  {
+    "name": "Owlet Smart Sock 3 Baby Monitor",
+    "brand": "Owlet",
+    "price_aed": 1191.0,
+    "category": "Monitoring",
+    "age_range": "0-18m",
+    "tags": [
+      "baby monitor",
+      "smart monitor",
+      "oxygen monitoring",
+      "newborn"
+    ],
+    "id": "MW-00160",
+    "in_stock": true,
+    "rating": 4.3,
+    "review_count": 507
+  },
+  {
+    "name": "Chicco Easy Meal High Chair",
+    "brand": "Chicco",
+    "price_aed": 374.0,
+    "category": "Feeding",
+    "age_range": "6m-3y",
+    "tags": [
+      "high chair",
+      "starting solids",
+      "feeding",
+      "weaning"
+    ],
+    "id": "MW-00161",
+    "in_stock": true,
+    "rating": 4.4,
+    "review_count": 342
+  },
+  {
+    "name": "Munchkin Stay Put Suction Bowl Set (3pk)",
+    "brand": "Munchkin",
+    "price_aed": 84.0,
+    "category": "Feeding",
+    "age_range": "4m+",
+    "tags": [
+      "suction bowl",
+      "weaning",
+      "starting solids",
+      "BPA-free"
+    ],
+    "id": "MW-00162",
+    "in_stock": true,
+    "rating": 3.6,
+    "review_count": 473
+  },
+  {
+    "name": "BÉABA Babycook Neo Baby Food Maker",
+    "brand": "BÉABA",
+    "price_aed": 628.0,
+    "category": "Feeding",
+    "age_range": "4m+",
+    "tags": [
+      "baby food processor",
+      "steam cooker",
+      "starting solids",
+      "blender"
+    ],
+    "id": "MW-00163",
+    "in_stock": true,
+    "rating": 4.4,
+    "review_count": 400
+  },
+  {
+    "name": "NUK Silicone First Spoons (2pk)",
+    "brand": "NUK",
+    "price_aed": 42.0,
+    "category": "Feeding",
+    "age_range": "4m+",
+    "tags": [
+      "silicone spoon",
+      "weaning spoon",
+      "starting solids"
+    ],
+    "id": "MW-00164",
+    "in_stock": true,
+    "rating": 4.0,
+    "review_count": 511
+  },
+  {
+    "name": "Philips Avent Anti-Colic Bottle (260ml)",
+    "brand": "Philips Avent",
+    "price_aed": 72.0,
+    "category": "Feeding",
+    "age_range": "0m+",
+    "tags": [
+      "bottle",
+      "anti-colic",
+      "newborn",
+      "feeding"
+    ],
+    "id": "MW-00165",
+    "in_stock": true,
+    "rating": 4.0,
+    "review_count": 622
+  },
+  {
+    "name": "Tommee Tippee Sippy Cup (230ml)",
+    "brand": "Tommee Tippee",
+    "price_aed": 50.0,
+    "category": "Feeding",
+    "age_range": "6m+",
+    "tags": [
+      "sippy cup",
+      "straw cup",
+      "starting solids",
+      "weaning"
+    ],
+    "id": "MW-00166",
+    "in_stock": true,
+    "rating": 3.5,
+    "review_count": 207
+  },
+  {
+    "name": "Munchkin Miracle 360 Trainer Cup",
+    "brand": "Munchkin",
+    "price_aed": 75.0,
+    "category": "Feeding",
+    "age_range": "6m+",
+    "tags": [
+      "sippy cup",
+      "trainer cup",
+      "weaning"
+    ],
+    "id": "MW-00167",
+    "in_stock": true,
+    "rating": 4.2,
+    "review_count": 788
+  },
+  {
+    "name": "My Brest Friend Original Nursing Pillow",
+    "brand": "My Brest Friend",
+    "price_aed": 295.0,
+    "category": "Nursing",
+    "age_range": "newborn",
+    "tags": [
+      "nursing pillow",
+      "breastfeeding",
+      "newborn"
+    ],
+    "id": "MW-00168",
+    "in_stock": true,
+    "rating": 4.6,
+    "review_count": 470
+  },
+  {
+    "name": "Medela Pump In Style MaxFlow Breast Pump",
+    "brand": "Medela",
+    "price_aed": 1232.0,
+    "category": "Nursing",
+    "age_range": "newborn+",
+    "tags": [
+      "breast pump",
+      "electric pump",
+      "pumping",
+      "return to work"
+    ],
+    "id": "MW-00169",
+    "in_stock": false,
+    "rating": 3.8,
+    "review_count": 720
+  },
+  {
+    "name": "Haakaa Silicone Manual Breast Pump (150ml)",
+    "brand": "Haakaa",
+    "price_aed": 90.0,
+    "category": "Nursing",
+    "age_range": "newborn+",
+    "tags": [
+      "breast pump",
+      "manual pump",
+      "nursing"
+    ],
+    "id": "MW-00170",
+    "in_stock": true,
+    "rating": 4.1,
+    "review_count": 578
+  },
+  {
+    "name": "Lansinoh Milk Storage Bags (25pk)",
+    "brand": "Lansinoh",
+    "price_aed": 57.0,
+    "category": "Nursing",
+    "age_range": "newborn+",
+    "tags": [
+      "milk storage bags",
+      "pumping",
+      "breastmilk",
+      "return to work"
+    ],
+    "id": "MW-00171",
+    "in_stock": true,
+    "rating": 4.6,
+    "review_count": 350
+  },
+  {
+    "name": "Medela Nursing Bra — Seamless Comfort",
+    "brand": "Medela",
+    "price_aed": 138.0,
+    "category": "Nursing",
+    "age_range": "nursing",
+    "tags": [
+      "nursing bra",
+      "breastfeeding",
+      "maternity"
+    ],
+    "id": "MW-00172",
+    "in_stock": true,
+    "rating": 4.0,
+    "review_count": 248
+  },
+  {
+    "name": "Graco Pack 'n Play Newborn Bassinet",
+    "brand": "Graco",
+    "price_aed": 599.0,
+    "category": "Sleep",
+    "age_range": "0-3m",
+    "tags": [
+      "bassinet",
+      "newborn sleep",
+      "co-sleeper",
+      "pack n play"
+    ],
+    "id": "MW-00173",
+    "in_stock": true,
+    "rating": 3.7,
+    "review_count": 560
+  },
+  {
+    "name": "Aden + Anais Muslin Swaddle Blankets (4pk)",
+    "brand": "Aden + Anais",
+    "price_aed": 198.0,
+    "category": "Sleep",
+    "age_range": "0-3m",
+    "tags": [
+      "swaddle",
+      "muslin",
+      "newborn",
+      "sleep sack",
+      "swaddle blanket"
+    ],
+    "id": "MW-00174",
+    "in_stock": true,
+    "rating": 3.8,
+    "review_count": 768
+  },
+  {
+    "name": "HALO SleepSack Wearable Blanket (S)",
+    "brand": "HALO",
+    "price_aed": 131.0,
+    "category": "Sleep",
+    "age_range": "0-6m",
+    "tags": [
+      "sleep sack",
+      "wearable blanket",
+      "swaddle",
+      "newborn"
+    ],
+    "id": "MW-00175",
+    "in_stock": true,
+    "rating": 5.0,
+    "review_count": 549
+  },
+  {
+    "name": "Chicco Next2Me Magic Co-Sleeping Crib",
+    "brand": "Chicco",
+    "price_aed": 945.0,
+    "category": "Sleep",
+    "age_range": "0-6m",
+    "tags": [
+      "crib",
+      "co-sleeper",
+      "bassinet",
+      "newborn sleep"
+    ],
+    "id": "MW-00176",
+    "in_stock": true,
+    "rating": 4.7,
+    "review_count": 315
+  },
+  {
+    "name": "Dreambaby Retractable Gate (76-82cm)",
+    "brand": "Dreambaby",
+    "price_aed": 230.0,
+    "category": "Safety",
+    "age_range": "6m-2y",
+    "tags": [
+      "baby gate",
+      "stair gate",
+      "baby proofing",
+      "crawling"
+    ],
+    "id": "MW-00177",
+    "in_stock": true,
+    "rating": 3.5,
+    "review_count": 558
+  },
+  {
+    "name": "Safety 1st Outlet Plug Covers (36pk)",
+    "brand": "Safety 1st",
+    "price_aed": 41.0,
+    "category": "Safety",
+    "age_range": "6m+",
+    "tags": [
+      "outlet covers",
+      "baby proofing",
+      "electrical safety",
+      "crawling"
+    ],
+    "id": "MW-00178",
+    "in_stock": false,
+    "rating": 3.6,
+    "review_count": 311
+  },
+  {
+    "name": "Dreambaby Foam Corner Guards (4pk)",
+    "brand": "Dreambaby",
+    "price_aed": 45.0,
+    "category": "Safety",
+    "age_range": "6m+",
+    "tags": [
+      "corner guards",
+      "edge guards",
+      "baby proofing",
+      "crawling"
+    ],
+    "id": "MW-00179",
+    "in_stock": true,
+    "rating": 4.8,
+    "review_count": 514
+  },
+  {
+    "name": "Infantino Grow-With-Me 4-in-1 Walker",
+    "brand": "Infantino",
+    "price_aed": 315.0,
+    "category": "Safety",
+    "age_range": "9m-2y",
+    "tags": [
+      "push walker",
+      "walking toy",
+      "baby walker",
+      "pull to stand"
+    ],
+    "id": "MW-00180",
+    "in_stock": false,
+    "rating": 3.9,
+    "review_count": 502
+  },
+  {
+    "name": "Mustela Gentle Cleansing Gel (500ml)",
+    "brand": "Mustela",
+    "price_aed": 82.0,
+    "category": "Skincare",
+    "age_range": "0m+",
+    "tags": [
+      "baby wash",
+      "baby skincare",
+      "gentle cleanser",
+      "newborn"
+    ],
+    "id": "MW-00181",
+    "in_stock": true,
+    "rating": 3.6,
+    "review_count": 501
+  },
+  {
+    "name": "Cetaphil Baby Moisturising Lotion (400ml)",
+    "brand": "Cetaphil",
+    "price_aed": 81.0,
+    "category": "Skincare",
+    "age_range": "0m+",
+    "tags": [
+      "baby lotion",
+      "moisturiser",
+      "baby skincare",
+      "newborn"
+    ],
+    "id": "MW-00182",
+    "in_stock": false,
+    "rating": 4.2,
+    "review_count": 602
+  },
+  {
+    "name": "Angelcare Soft Touch Baby Bath Support",
+    "brand": "Angelcare",
+    "price_aed": 162.0,
+    "category": "Bath",
+    "age_range": "0-6m",
+    "tags": [
+      "bath support",
+      "baby bath",
+      "newborn",
+      "bath seat"
+    ],
+    "id": "MW-00183",
+    "in_stock": false,
+    "rating": 3.7,
+    "review_count": 588
+  },
+  {
+    "name": "Skip Hop Moby Smart Sling 3-Stage Tub",
+    "brand": "Skip Hop",
+    "price_aed": 210.0,
+    "category": "Bath",
+    "age_range": "0-2y",
+    "tags": [
+      "baby bath tub",
+      "bath tub",
+      "bath seat",
+      "bath toys"
+    ],
+    "id": "MW-00184",
+    "in_stock": false,
+    "rating": 3.9,
+    "review_count": 583
+  },
+  {
+    "name": "Skip Hop Vibrant Village Activity Gym",
+    "brand": "Skip Hop",
+    "price_aed": 400.0,
+    "category": "Play",
+    "age_range": "0-12m",
+    "tags": [
+      "play mat",
+      "activity gym",
+      "tummy time",
+      "sensory",
+      "newborn play"
+    ],
+    "id": "MW-00185",
+    "in_stock": true,
+    "rating": 4.7,
+    "review_count": 243
+  },
+  {
+    "name": "Nuby Garden Fresh Fruitsicles Teether (4pk)",
+    "brand": "Nuby",
+    "price_aed": 63.0,
+    "category": "Teething",
+    "age_range": "4m+",
+    "tags": [
+      "teether",
+      "teething toy",
+      "sensory",
+      "BPA-free"
+    ],
+    "id": "MW-00186",
+    "in_stock": true,
+    "rating": 4.9,
+    "review_count": 316
+  },
+  {
+    "name": "Fisher-Price Laugh & Learn Smart Stages Chair",
+    "brand": "Fisher-Price",
+    "price_aed": 181.0,
+    "category": "Play",
+    "age_range": "9m-3y",
+    "tags": [
+      "learning toy",
+      "musical toy",
+      "toddler toy",
+      "educational"
+    ],
+    "id": "MW-00187",
+    "in_stock": true,
+    "rating": 4.0,
+    "review_count": 647
+  },
+  {
+    "name": "Manhattan Toy Winkel Rattle & Sensory Toy",
+    "brand": "Manhattan Toy",
+    "price_aed": 84.0,
+    "category": "Play",
+    "age_range": "3m-2y",
+    "tags": [
+      "rattle",
+      "sensory toy",
+      "teether",
+      "soft toy"
+    ],
+    "id": "MW-00188",
+    "in_stock": true,
+    "rating": 3.6,
+    "review_count": 793
+  },
+  {
+    "name": "VTech Baby Sort & Discover Activity Cube",
+    "brand": "VTech",
+    "price_aed": 141.0,
+    "category": "Play",
+    "age_range": "6m-3y",
+    "tags": [
+      "shape sorter",
+      "stacking toys",
+      "educational",
+      "activity cube"
+    ],
+    "id": "MW-00189",
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 172
+  },
+  {
+    "name": "Melissa & Doug Wooden Stacking Rainbow",
+    "brand": "Melissa & Doug",
+    "price_aed": 128.0,
+    "category": "Play",
+    "age_range": "12m+",
+    "tags": [
+      "stacking toys",
+      "wooden toy",
+      "educational",
+      "toddler"
+    ],
+    "id": "MW-00190",
+    "in_stock": true,
+    "rating": 3.7,
+    "review_count": 430
+  },
+  {
+    "name": "Pampers Newborn Nappies Size 1 (84pk)",
+    "brand": "Pampers",
+    "price_aed": 85.0,
+    "category": "Diapering",
+    "age_range": "0-3m",
+    "tags": [
+      "newborn diapers",
+      "nappies",
+      "disposable diapers",
+      "newborn"
+    ],
+    "id": "MW-00191",
+    "in_stock": true,
+    "rating": 3.9,
+    "review_count": 249
+  },
+  {
+    "name": "Huggies Ultra Comfort Newborn Nappies (84pk)",
+    "brand": "Huggies",
+    "price_aed": 88.0,
+    "category": "Diapering",
+    "age_range": "0-3m",
+    "tags": [
+      "newborn diapers",
+      "nappies",
+      "newborn",
+      "diapering"
+    ],
+    "id": "MW-00192",
+    "in_stock": true,
+    "rating": 4.8,
+    "review_count": 84
+  },
+  {
+    "name": "Radio Flyer Classic Red Tricycle",
+    "brand": "Radio Flyer",
+    "price_aed": 406.0,
+    "category": "Outdoor Play",
+    "age_range": "12m-3y",
+    "tags": [
+      "ride-on toys",
+      "tricycle",
+      "outdoor",
+      "toddler"
+    ],
+    "id": "MW-00193",
+    "in_stock": true,
+    "rating": 4.7,
+    "review_count": 652
+  },
+  {
+    "name": "Summer Infant My Fun Potty",
+    "brand": "Summer Infant",
+    "price_aed": 120.0,
+    "category": "Potty Training",
+    "age_range": "18m+",
+    "tags": [
+      "potty training seat",
+      "potty",
+      "toilet training",
+      "toddler"
+    ],
+    "id": "MW-00194",
+    "in_stock": true,
+    "rating": 3.8,
+    "review_count": 129
+  },
+  {
+    "name": "Ergobaby 360 All-Position Baby Carrier",
+    "brand": "Ergobaby",
+    "price_aed": 639.0,
+    "category": "Carriers",
+    "age_range": "0m-4y",
+    "tags": [
+      "baby carrier",
+      "ergonomic carrier",
+      "babywearing"
+    ],
+    "id": "MW-00195",
+    "in_stock": true,
+    "rating": 4.9,
+    "review_count": 157
+  },
+  {
+    "name": "Doona Infant Car Seat + Stroller",
+    "brand": "Doona",
+    "price_aed": 2342.0,
+    "category": "Travel",
+    "age_range": "0-13kg",
+    "tags": [
+      "stroller",
+      "car seat",
+      "travel system",
+      "newborn",
+      "infant"
+    ],
+    "id": "MW-00196",
+    "in_stock": true,
+    "rating": 4.0,
+    "review_count": 778
+  },
+  {
+    "name": "Maxi-Cosi Pria 85 Convertible Car Seat",
+    "brand": "Maxi-Cosi",
+    "price_aed": 933.0,
+    "category": "Travel",
+    "age_range": "0-4y",
+    "tags": [
+      "car seat",
+      "convertible car seat",
+      "safety",
+      "newborn",
+      "toddler"
+    ],
+    "id": "MW-00197",
+    "in_stock": true,
+    "rating": 4.2,
+    "review_count": 491
+  },
+  {
+    "name": "Chicco Bravo Trio Travel System",
+    "brand": "Chicco",
+    "price_aed": 1612.0,
+    "category": "Travel",
+    "age_range": "0-3y",
+    "tags": [
+      "stroller",
+      "travel system",
+      "pram",
+      "buggy",
+      "newborn"
+    ],
+    "id": "MW-00198",
+    "in_stock": true,
+    "rating": 4.9,
+    "review_count": 524
+  },
+  {
+    "name": "Baby Bjorn Baby Monitor 330A",
+    "brand": "Baby Bjorn",
+    "price_aed": 627.0,
+    "category": "Monitoring",
+    "age_range": "0m+",
+    "tags": [
+      "baby monitor",
+      "audio monitor",
+      "newborn",
+      "sleep monitoring"
+    ],
+    "id": "MW-00199",
+    "in_stock": true,
+    "rating": 4.4,
+    "review_count": 454
+  },
+  {
+    "name": "Owlet Smart Sock 3 Baby Monitor",
+    "brand": "Owlet",
+    "price_aed": 1310.0,
+    "category": "Monitoring",
+    "age_range": "0-18m",
+    "tags": [
+      "baby monitor",
+      "smart monitor",
+      "oxygen monitoring",
+      "newborn"
+    ],
+    "id": "MW-00200",
+    "in_stock": true,
+    "rating": 3.5,
+    "review_count": 246
+  }
+]
