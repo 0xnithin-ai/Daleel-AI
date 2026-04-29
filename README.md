@@ -257,3 +257,21 @@ This project was built with AI-assisted workflows:
 - manual code review for grounding, schema strictness, and uncertainty behavior
 
 AI was used to accelerate development, but architecture and acceptance decisions were manually verified through eval design and code review.
+
+## AI Usage Note
+
+- Built using Cursor/Codex for implementation and refactors, with manual architecture and review decisions.
+- Used Groq (`llama-3.3-70b-versatile`) for core reasoning and Arabic copy generation.
+- Used AI assistance for prompt iteration, schema-shape tuning, and debugging loops.
+- Overruled generated code when it reduced grounding, schema strictness, or uncertainty handling.
+- All final behavior and deliverables were manually validated and documented.
+
+## Time Log
+
+- Discovery + scope selection: 50m
+- Core agent + tools integration: 1h 45m
+- Schema validation + Arabic pass: 55m
+- Eval setup + test case design + runs: 1h 15m
+- Docs (`README.md`, `EVALS.md`, `TRADEOFFS.md`) + packaging: 45m
+
+Planned effort was ~5 hours. Actual effort was ~9-10 hours due to debugging and API quota/rerun constraints.
