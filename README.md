@@ -109,6 +109,9 @@ flowchart TD
   - Groq model calls
   - first-time HuggingFace model download (`all-MiniLM-L6-v2`)
 
+## Video Walkthrough
+- Loom: https://www.loom.com/share/d341d94f3abd45628fc953c53da6cdfd
+
 ---
 
 ## Local Setup

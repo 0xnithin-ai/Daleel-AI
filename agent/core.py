@@ -8,7 +8,15 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from dotenv import load_dotenv
-load_dotenv()
+# Load env vars for LLM + tools. We use override=True so restarts pick up changes
+# even if older values are already present in the current process env.
+load_dotenv(override=True)
+
+# `langchain_groq` reads `GROQ_API_KEY`, but this repo historically used
+# `Groq_api_key` in `.env` / docs. Map the legacy name for compatibility.
+_legacy_groq_key = os.getenv("Groq_api_key")
+if _legacy_groq_key:
+    os.environ["GROQ_API_KEY"] = _legacy_groq_key
 
 from langchain_classic.agents import AgentExecutor, create_react_agent
 from langchain_core.prompts import PromptTemplate
