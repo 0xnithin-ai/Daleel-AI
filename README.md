@@ -114,6 +114,14 @@ flowchart TD
 
 ---
 
+## Track A Submission Artifacts
+
+- `EVALS.md`: rubric, test set, scoring method, and eval summary
+- `TRADEOFFS.md`: problem choice, architecture decisions, tradeoffs, and next steps
+- Loom walkthrough: https://www.loom.com/share/d341d94f3abd45628fc953c53da6cdfd
+
+---
+
 ## Local Setup
 
 ### 1) Clone and enter project
@@ -237,3 +245,15 @@ Validation is strict via `schemas/shopping_guide.py`; malformed outputs are surf
 
 - The repository currently includes a `venv` directory in workspace files; this is not required for normal usage when you create your own `.venv`.
 - If you want reproducible fresh setup, always rebuild the index locally using the setup steps above.
+
+---
+
+## Tooling Transparency
+
+This project was built with AI-assisted workflows:
+
+- Cursor/Codex agent workflow for implementation and refactors
+- LLM-assisted prompt iteration and output-shape tuning
+- manual code review for grounding, schema strictness, and uncertainty behavior
+
+AI was used to accelerate development, but architecture and acceptance decisions were manually verified through eval design and code review.
